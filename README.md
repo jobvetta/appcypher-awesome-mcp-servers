@@ -238,6 +238,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 
+- <img height="12" width="12" src="https://www.jobvetta.com/favicon-32x32.png" alt="Jobvetta Logo" /> [jobvetta/jobvetta-mcp](https://github.com/jobvetta/jobvetta-mcp) - Search 6.5M+ live verified employer career-site job postings across 242 countries, inspect company hiring velocity signals, and compute market salary benchmarks.
 ## 🗺️ <a name="location-services"></a>Location Services
 
 > Geographic and location-based services integration. Enables access to mapping data, directions, and place information.
